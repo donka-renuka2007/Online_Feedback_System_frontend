@@ -1,0 +1,46 @@
+<html>
+  <head>
+    <title>see results</title>
+  </head>
+  <body>
+    <h2 style="text-align:center;">
+      list of students who gave feedback
+    </h2>
+    <h2 style="text-align:center;">All Feedback Results</h2>
+    
+
+  <table border="1" id="student_table" style="border-collapse:collapse; width:100%;">
+  <thead>
+    <tr style="background-color:lightblue;">
+      <th>Name</th>
+      <th>Roll No</th>
+      <th>Subject</th>
+      <th>Score</th>
+    </tr>
+  </thead>
+  <tbody>
+  </tbody>
+</table>
+
+
+ <script>
+  var students = JSON.parse(localStorage.getItem("students")) || [];
+
+  var tableBody = document.querySelector("#student_table tbody");
+
+  students.forEach(function(student){
+
+    var row = document.createElement("tr");
+
+    row.innerHTML =
+      "<td>" + student.name + "</td>" +
+      "<td>" + student.rollno + "</td>" +
+      "<td>" + student.subject + "</td>" +
+      "<td>" + student.score + "</td>";
+
+    tableBody.appendChild(row);
+  });
+
+</script>
+  </body>
+</html>

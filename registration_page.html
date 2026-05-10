@@ -1,0 +1,65 @@
+<html>
+  <head>
+    <title>registration</title>
+    <style>
+      .register-button{
+        background-color:green;
+        color:white;
+        border:none;
+        padding-left:20px;
+        padding-right:20px;
+        padding-top:10px;
+        padding-bottom:10px;
+        border-radius:10px;
+        cursor:pointer;
+        font-weight:bold;
+      }
+      .register-button:hover{
+        box-shadow:5px 5px 2px rgba(0,0,0,0.15);
+      }
+      .register-button:active{
+        opacity:0.4;
+      }
+      input{
+      padding:10px;
+      border-radius:20px;
+      box-shadow:2px 3px 4px rgba(0,0,0,0.15);
+      border:none;
+      }
+    </style>
+  </head>
+  <body style="
+  background-color:lightpink;">
+      <div style="
+      display:flex;
+      flex-direction:column;
+      height:300px;
+      width:300px;
+      background-color:lightblue;
+      border:4px solid blue;
+      padding:30px;
+      margin-left:600px;
+      margin-top:200px;">
+      <div>
+        <p><label>Name: </label>
+          <input id="name" type="text" placeholder="enter your name">
+        </p>
+      </div>
+      <div>
+        <p>
+          <label>Roll No: </label>
+          <input type="text" placeholder="enter your rollno" id="rollno">
+        </p>
+      </div>
+      <div style="
+      margin-top:100px;
+      margin-left:100px;
+      ">
+        <button onclick="feedback_open()" class="register-button">Register</button>
+      </div>
+      </div>
+      <script src="java_script_code.js">
+
+      </script>
+  </body>
+</html>

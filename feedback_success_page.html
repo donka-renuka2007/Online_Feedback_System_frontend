@@ -1,0 +1,50 @@
+<html>
+  <head>
+    <title>feedback successfully completed</title>
+    <style>
+      .see_results{
+        margin-left:700px;
+        margin-top:20px;
+        background-color:blue;
+        color:white;
+        font-weight:bold;
+        border:none;
+        padding:20px;
+        border-radius:20px;
+        cursor:pointer
+      }
+      .see_results:hover{
+        opacity:0.6;
+      }
+    </style>
+  </head>
+  <body>
+    <div style="
+      display:flex;
+      flex-direction:column;
+      background-color:lightblue;
+      width:300px;
+      padding:20px;
+      margin-left:600px;
+      margin-top:200px;
+      border:4px solid blue;">
+    <p>🎉<span id="sub"></span> feedback done! 🎊</p>
+    <p>score is <span id="score" ></span>/25</p>
+    <p>average score is <span id="avg_score"></span>/5</p>
+    </div>
+    
+      <button  class="see_results" onclick="see_results()">See Results</button>
+    
+    <script>
+      var feedback_done_subject=localStorage.getItem("feedback_done_subject");
+      var score=localStorage.getItem("score");
+      var average_score=localStorage.getItem("average_score");
+      document.getElementById("sub").innerHTML=feedback_done_subject;
+      document.getElementById("score").innerHTML=score;
+      document.getElementById("avg_score").innerHTML=average_score;
+      function see_results(){
+        window.location.href="see_results.html";
+      }
+    </script>
+  </body>
+</html>
