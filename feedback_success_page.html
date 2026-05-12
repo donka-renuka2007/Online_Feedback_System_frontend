@@ -21,6 +21,24 @@
   <body>
     <div style="
       display:flex;
+      justify-content:space-between;
+      height:50px;
+      background-color:lightblue;
+      align-items:center;
+      border:4px solid blue;
+      ">
+      <div>
+        Welcome to feedback form
+      </div>
+      <div>
+        <p>Name: <span id="name_print"></span></p>
+      </div>
+      <div>
+        <p>Rollno: <span id="rollno_print"></span></p>
+      </div>
+    </div>
+    <div style="
+      display:flex;
       flex-direction:column;
       background-color:lightblue;
       width:300px;
@@ -36,6 +54,10 @@
       <button  class="see_results" onclick="see_results()">See Results</button>
     
     <script>
+      var name=localStorage.getItem("name");
+      var rollno=localStorage.getItem("rollno");
+      document.getElementById("name_print").innerHTML=name;
+      document.getElementById("rollno_print").innerHTML=rollno;
       var feedback_done_subject=localStorage.getItem("feedback_done_subject");
       var score=localStorage.getItem("score");
       var average_score=localStorage.getItem("average_score");

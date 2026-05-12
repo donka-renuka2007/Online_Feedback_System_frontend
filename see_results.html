@@ -3,8 +3,25 @@
     <title>see results</title>
   </head>
   <body>
+    <div style="
+      display:flex;
+      justify-content:space-between;
+      height:50px;
+      background-color:lightblue;
+      align-items:center;
+      border:4px solid blue;">
+      <div>
+        Welcome to feedback form
+      </div>
+      <div>
+        <p>Name: <span id="name_print"></span></p>
+      </div>
+      <div>
+        <p>Rollno: <span id="rollno_print"></span></p>
+      </div>
+    </div>
     <h2 style="text-align:center;">
-      list of students who gave feedback
+      list of subjects you gave feedback
     </h2>
     <h2 style="text-align:center;">All Feedback Results</h2>
     
@@ -24,6 +41,10 @@
 
 
  <script>
+      var name=localStorage.getItem("name");
+      var rollno=localStorage.getItem("rollno");
+      document.getElementById("name_print").innerHTML=name;
+      document.getElementById("rollno_print").innerHTML=rollno;
   var students = JSON.parse(localStorage.getItem("students")) || [];
 
   var tableBody = document.querySelector("#student_table tbody");
